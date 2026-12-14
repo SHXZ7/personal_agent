@@ -20,9 +20,8 @@ backend/venv/
 backend/ENV/
 
 # System / IDE files
+.vscode/
 .idea/
 *.log
 .DS_Store
 Thumbs.db
-config.bat
-node_modules
